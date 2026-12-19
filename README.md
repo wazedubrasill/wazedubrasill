@@ -36,7 +36,6 @@ Costruisco strumenti web interattivi pensati per chi studia informatica: zero in
 - **Multi-sottodominio su Vercel:**
   - [`www.wikigeremia.it`](https://www.wikigeremia.it) — piattaforma principale e laboratori interattivi
   - [`status.wikigeremia.it`](https://status.wikigeremia.it) — dashboard di monitoraggio in tempo reale
-  - `ops.wikigeremia.it` — pannello privato *Ops Mission Control* protetto da autenticazione biometrica **WebAuthn Passkey** e hardening HMAC
 
 ---
 
